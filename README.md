@@ -1,6 +1,6 @@
 ### Hi, I'm Yuvraj 👋
 
-I build agentic AI systems, and the guardrails and evals that make them trustworthy. Final-year B.Tech CSE (Data Science) at Amity University, Noida. Co-founder of [Strukt AI](https://struktai.work), which turns 2D floor plans into 3D spaces.
+I build agentic AI systems, and the guardrails and evals that make them trustworthy. Final-year B.Tech CSE (Data Science) at Amity University, Noida. Working at[Strukt AI](https://struktai.work), which turns 2D floor plans into 3D spaces.
 
 **What I care about:** agents that take actions, not just chat, and numbers I can defend.
 
